@@ -2077,3 +2077,8 @@
 | 2026-11-23 | wacoallingerie.uk | 1 | country site |
 | 2026-11-23 | sexyland.com | 1 | home page |
 | 2026-11-23 | sexyhub.us | 1 | home page |
+| 2026-11-30 | lingerie4u.gr | 1 | home page |
+| 2026-11-30 | cuup.com | 1 | third-party sources |
+| 2026-11-30 | tularosa.com | 1 | third-party sources |
+| 2026-11-30 | thereformation.com | 2 | third-party sources |
+| 2026-11-30 | lingeriemanufaktur.at | 1 | home page |
