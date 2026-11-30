@@ -2082,3 +2082,12 @@
 | 2026-11-30 | tularosa.com | 1 | third-party sources |
 | 2026-11-30 | thereformation.com | 2 | third-party sources |
 | 2026-11-30 | lingeriemanufaktur.at | 1 | home page |
+| 2026-11-30 | lingerie-sexy-usa.com | 1 | home page |
+| 2026-11-30 | sexywomeninlingerie.com | 1 | home page |
+| 2026-11-30 | sexyboutik.com | 1 | home page |
+| 2026-11-30 | sexysearch.net | 1 | home page |
+| 2026-11-30 | sexysuche.de | 1 | home page |
+| 2026-11-30 | sexygirl107.com | 1 | home page |
+| 2026-11-30 | popsexy.net | 1 | home page |
+| 2026-11-30 | sexybegin.nl | 1 | home page |
+| 2026-11-30 | sexyforever.vn | 1 | home page |
