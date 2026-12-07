@@ -2191,3 +2191,5 @@
 | 2026-12-07 | hurley.jp | 1 | country site |
 | 2026-12-07 | honeybirdette.co.uk | 1 | country site |
 | 2026-12-07 | honeybirdette.com.au | 1 | country site |
+| 2026-12-07 | romwe.com | 2 | search snippet, category page |
+| 2026-12-07 | shein.com | 2 | search snippet, category page |
