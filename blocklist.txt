@@ -40,6 +40,7 @@
 ||amarbiquinis.com.br^
 ||amazonsurf.co.nz^
 ||ambiletics.com^
+||aminiswim.com^
 ||amorana.at^
 ||amorana.ch^
 ||amorana.co.uk^
@@ -65,6 +66,7 @@
 ||anita.ch^
 ||anita.com^
 ||anita.de^
+||annadessous.de^
 ||annecole.com^
 ||annsummers.com^
 ||anyalust.com^
@@ -203,6 +205,7 @@
 ||bikinis.com^
 ||bikinis.de^
 ||bikinisports.com^
+||bikinisrio.com^
 ||bikinivillage.com^
 ||bikyni.com^
 ||billabong.co.nz^
@@ -324,6 +327,7 @@
 ||bouxavenue.uk^
 ||bouxavenue.us^
 ||bra-indo.com^
+||brabrabra.ua^
 ||bracli-dessous.com^
 ||bracli-dessous.de^
 ||bracli.co^
@@ -552,6 +556,7 @@
 ||davidnieper.de^
 ||davidnieper.fr^
 ||daviswear.de^
+||deadgoodundies.com^
 ||deardylan.co^
 ||dearkates.com^
 ||debras.com.au^
@@ -567,6 +572,7 @@
 ||dessousdeluxe.de^
 ||dessousfeminins.eu^
 ||dessousforyou.de^
+||dessousnachmass.de^
 ||dessousunddu-shop.de^
 ||dessus-dessous.fr^
 ||dessus-lingerie.com^
@@ -582,6 +588,7 @@
 ||divasboudoir.com^
 ||dollhousebikinis.com^
 ||dollskill.com^
+||doppeld.de^
 ||doppelpacks.de^
 ||doralarsen.com^
 ||dosexybabes.com^
@@ -679,6 +686,7 @@
 ||feelou.co^
 ||feelou.com^
 ||feelou.nl^
+||feinewaesche.de^
 ||felina.at^
 ||felina.ch^
 ||felina.com^
@@ -751,6 +759,7 @@
 ||froufrou-lingerie.com^
 ||fruit.com^
 ||fruitybooty.co.uk^
+||fuckundies.com^
 ||fuerstenberg-fashion.de^
 ||gambetta-lingerie.com^
 ||gatta.com^
@@ -990,6 +999,7 @@
 ||knix.ca^
 ||knix.com^
 ||koerbchen-wien.at^
+||koerpernah-berlin.de^
 ||kompressionsmieder-onlineshop.de^
 ||koramikino.de^
 ||koraru.co^
@@ -1011,6 +1021,7 @@
 ||ladanunderwear.com^
 ||ladolcevita.ch^
 ||ladybirdlingerie.com^
+||ladym-dessous.de^
 ||lafilledo.be^
 ||lafilledo.com^
 ||lalilouche.com^
@@ -1021,6 +1032,7 @@
 ||lapaz.in^
 ||lapecheswim.com^
 ||laperla.com^
+||laplayadelago.com^
 ||laplayaescort.cl^
 ||lareveche.com^
 ||lareveche.it^
@@ -1089,6 +1101,7 @@
 ||liandraswim.com^
 ||liberte.co^
 ||liebeslust.de^
+||liir.no^
 ||lijouvintage.com^
 ||like-it-pants.com^
 ||liliannelingerie.com^
@@ -1137,17 +1150,20 @@
 ||lingeriematterhorn.fr^
 ||lingeriemodhla.com^
 ||lingeriepakistan.com^
+||lingeriesg.com^
 ||lingeriestore.ro^
 ||lingerieunderworld.com^
 ||lingeriextc.com^
 ||lingeriexxxtubes.com^
 ||linierelingerie.com^
+||linierie.de^
 ||lisecharmel.com^
 ||littlewomen.com^
 ||livcocorsetti.co.uk^
 ||livcocorsetti.com^
 ||livcocorsetti.fr^
 ||lively.com^
+||lojasummersoul.com.br^
 ||loleiaswim.com^
 ||londi.com^
 ||londrebodywear.ca^
@@ -1169,7 +1185,9 @@
 ||lounge.com^
 ||loungeunderwear.com^
 ||lovable.it^
+||lovebirdlingerie.com^
 ||lovecovera.com^
+||lovelibra.com^
 ||loversland.com^
 ||lovesexshop.at^
 ||lovesexshop.be^
@@ -1185,6 +1203,7 @@
 ||lovesexshop.se^
 ||lovestoriesintimates.com^
 ||lspace.com^
+||luamorena.com.br^
 ||lulifama.com^
 ||lunasplendida.com^
 ||lunasplendida.es^
@@ -1198,6 +1217,7 @@
 ||lybethras.com^
 ||maabooswimwear.com^
 ||maaji.co^
+||maboiteadessous.com^
 ||madalynne.com^
 ||madeleine.com^
 ||mademoiselle-lingerie.com^
@@ -1273,6 +1293,7 @@
 ||milasimona.com^
 ||mimiholliday.com^
 ||mimoli-dessous.de^
+||mimundosexy.com^
 ||minimale-animale.com^
 ||minimaleanimale.com^
 ||miraclesuit.com^
@@ -1312,6 +1333,7 @@
 ||mollyandmy.com^
 ||mollyandmy.de^
 ||mollyandmy.pl^
+||momsexyvideo.com^
 ||mona.de^
 ||monamoda.at^
 ||monamoda.de^
@@ -1324,6 +1346,7 @@
 ||monteandlou.com^
 ||montelleintimates.com^
 ||morangobrasil.com.br^
+||morenarosa.com.br^
 ||moxyintimates.com^
 ||mr-mrs-love.de^
 ||mujeresdesnudasenlaplaya.com^
@@ -1355,10 +1378,12 @@
 ||natvbasics.com^
 ||naughtyknickers.co.uk^
 ||naughtyknickers.com^
+||navabeachwear.com.br^
 ||nbielizna.pl^
 ||negativeunderwear.com^
 ||nekidswimwear.com^
 ||nenes-paris.com^
+||nerdporn.sexy^
 ||netlingeri.com^
 ||netlingeri.de^
 ||netlingeri.dk^
@@ -1380,6 +1405,7 @@
 ||nonsolointimoshop.it^
 ||noppies.com^
 ||nordmeerjungfrau.de^
+||nouvelle-dessous.de^
 ||nubianskin.com^
 ||nudea.com^
 ||nudea.pl^
@@ -1482,6 +1508,7 @@
 ||popunderwear.com^
 ||porno365.sexy^
 ||pornoklinge.com^
+||pornozebra.com^
 ||pourmoi.co.uk^
 ||pqswim.com^
 ||pradloskiny.cz^
@@ -1492,8 +1519,10 @@
 ||primadonna.com^
 ||princessetamtam.com^
 ||princesspolly.com^
+||priveunderwear.gr^
 ||profi-bra.de^
 ||protreksport.de^
+||puraintimates.com^
 ||puravidaswim.com^
 ||qrucifix.com^
 ||queenlingerie.lv^
@@ -1536,6 +1565,7 @@
 ||romberg-underwear.com^
 ||rosegal.com^
 ||roxy-germany.de^
+||roxy-ireland.ie^
 ||roxy-uk.co.uk^
 ||roxy.com.sg^
 ||roxy.com^
@@ -1552,8 +1582,10 @@
 ||s-world.at^
 ||sagesunder.com^
 ||sageswm.com^
+||saintmaloplage.com^
 ||saintsomebody.com.au^
 ||saleblackcorset.com^
+||sallystoy.com^
 ||saltandripple.com^
 ||saltgypsy.com^
 ||saltiswimwear.co.za^
@@ -1614,6 +1646,7 @@
 ||sexy-spodni-pradlo.cz^
 ||sexy-tojiko4.top^
 ||sexy-video.cc^
+||sexy245.com^
 ||sexy4arab.com^
 ||sexy6tube.com^
 ||sexyandfunny.com^
@@ -1647,8 +1680,10 @@
 ||sexycunt.vip^
 ||sexydixy.com^
 ||sexyegirls.to^
+||sexyelephant.hr^
 ||sexyelephant.hu^
 ||sexyelephant.ro^
+||sexyfans.jp^
 ||sexyfat-women.com^
 ||sexyfatmature.net^
 ||sexyfeet.tv^
@@ -1767,6 +1802,7 @@
 ||shopakira.com^
 ||shopaverie.com^
 ||shopbtemptd.com^
+||shopcider.com^
 ||shopcuup.com^
 ||shopfollowsuit.com^
 ||shoplabellaintimates.com^
@@ -2029,6 +2065,7 @@
 ||vilebrequin.com^
 ||vintage-style-bodensee.de^
 ||vipnudesexygirls.com^
+||viralsexyvideo.com^
 ||vitaminaswim.com^
 ||vitego-shop.de^
 ||vivisence.com^
@@ -2058,6 +2095,7 @@
 ||wamaunderwear.com^
 ||warehouse-one.de^
 ||warners.com^
+||waverleyswim.com^
 ||wearcommando.com^
 ||wearembrace.ca^
 ||wearembrace.com^
@@ -2084,6 +2122,7 @@
 ||wolford.com^
 ||wolfordshop.ch^
 ||wolfordshop.co.uk^
+||wolfordshop.com^
 ||wolfordshop.de^
 ||womensecret.com^
 ||wonderbra.ca^
