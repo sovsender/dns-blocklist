@@ -2139,3 +2139,7 @@
 | 2026-12-07 | bethrichards.com | 1 | third-party sources |
 | 2026-12-07 | yitty.com | 1 | third-party sources |
 | 2026-12-07 | hara.earth | 1 | search snippet, third-party sources |
+| 2026-12-07 | bikinifanatics.com | 1 | home page |
+| 2026-12-07 | javthonglor.cc | 1 | home page |
+| 2026-12-07 | javthonglor.net | 1 | home page |
+| 2026-12-07 | sexysonal.com | 1 | home page |
