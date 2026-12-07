@@ -2127,3 +2127,15 @@
 | 2026-11-30 | lingeriemanufaktur.com | 1 | country site |
 | 2026-11-30 | wacoal.fr | 1 | country site |
 | 2026-11-30 | cottonon.com.au | 2 | country site |
+| 2026-12-07 | stefaniafrangista.com | 1 | home page |
+| 2026-12-07 | polskabielizna.com.ua | 1 | home page |
+| 2026-12-07 | marlot.com.ar | 1 | home page |
+| 2026-12-07 | styx-underwear.cz | 1 | sitemap |
+| 2026-12-07 | chite-lingerie.com | 1 | domain name |
+| 2026-12-07 | sexybuttpics.net | 1 | domain name |
+| 2026-12-07 | bellethelabel.com | 1 | third-party sources |
+| 2026-12-07 | letsswim.co | 1 | third-party sources |
+| 2026-12-07 | ziah.com.au | 1 | third-party sources |
+| 2026-12-07 | bethrichards.com | 1 | third-party sources |
+| 2026-12-07 | yitty.com | 1 | third-party sources |
+| 2026-12-07 | hara.earth | 1 | search snippet, third-party sources |
