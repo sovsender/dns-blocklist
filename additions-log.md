@@ -2182,3 +2182,12 @@
 | 2026-12-07 | waverleyswim.com | 1 | sitemap |
 | 2026-12-07 | morenarosa.com.br | 2 | sitemap |
 | 2026-12-07 | shopcider.com | 2 | collections list |
+| 2026-12-07 | linierie.com | 1 | country site |
+| 2026-12-07 | lovelibra.com.au | 1 | country site |
+| 2026-12-07 | lovelibra.co.nz | 1 | country site |
+| 2026-12-07 | brabrabra.pl | 1 | country site |
+| 2026-12-07 | morenarosa.jp | 1 | country site |
+| 2026-12-07 | deadgoodundies.co.uk | 1 | country site |
+| 2026-12-07 | hurley.jp | 1 | country site |
+| 2026-12-07 | honeybirdette.co.uk | 1 | country site |
+| 2026-12-07 | honeybirdette.com.au | 1 | country site |
