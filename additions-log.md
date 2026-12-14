@@ -2319,3 +2319,12 @@
 | 2026-12-14 | withjean.com.au | 1 | brand decision |
 | 2026-12-14 | peachjohn.com.hk | 1 | brand decision |
 | 2026-12-14 | cottonon.ae | 2 | brand decision |
+| 2026-12-14 | callsexy.in | 1 | home page |
+| 2026-12-14 | omg.sexy | 1 | home page |
+| 2026-12-14 | sexyhaven.com | 1 | home page |
+| 2026-12-14 | jemontremalingerie.com | 1 | home page |
+| 2026-12-14 | goodly-lingerie.co.uk | 1 | home page |
+| 2026-12-14 | bikinini.com | 1 | home page |
+| 2026-12-14 | gigicbikinis.com | 1 | home page |
+| 2026-12-14 | cutesexytube.com | 1 | domain name |
+| 2026-12-14 | hotsexygirlz.com | 1 | domain name |
