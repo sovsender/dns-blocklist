@@ -2315,3 +2315,7 @@
 | 2026-12-14 | sokolofflingerie.com | 1 | domain name |
 | 2026-12-14 | lingerie-indiscrete.com | 1 | domain name |
 | 2026-12-14 | julielingerie.nl | 1 | domain name |
+| 2026-12-14 | victoriassecret.co.uk | 1 | brand decision |
+| 2026-12-14 | withjean.com.au | 1 | brand decision |
+| 2026-12-14 | peachjohn.com.hk | 1 | brand decision |
+| 2026-12-14 | cottonon.ae | 2 | brand decision |

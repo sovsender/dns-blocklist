@@ -558,6 +558,7 @@
 ||cosabella.fr^
 ||costumeglamour.com^
 ||cottonique.com^
+||cottonon.ae^
 ||cottonon.com.au^
 ||cottonon.com^
 ||coucouintimates.com^
@@ -1586,6 +1587,7 @@
 ||pauroman.mx^
 ||peachaus.com^
 ||peachjohn.co.jp^
+||peachjohn.com.hk^
 ||peachunderwear.co^
 ||pearlandcaviar.gr^
 ||perfectcorsetny.com^
@@ -2190,6 +2192,7 @@
 ||vickys-nylons.nl^
 ||vickysnylons.de^
 ||victoireboutique.com^
+||victoriassecret.co.uk^
 ||victoriassecret.com^
 ||victoriassecret.pl^
 ||viderislingerie.com^
@@ -2247,6 +2250,7 @@
 ||wildnesslingerie.com^
 ||windsorstore.com^
 ||wisteriaandwillow.com.au^
+||withjean.com.au^
 ||withjean.com^
 ||witt-weiden.de^
 ||wodstore.de^
