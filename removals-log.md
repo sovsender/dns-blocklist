@@ -15,3 +15,5 @@
 | 2026-11-06 | veromoda.nl | weak evidence re-check |
 | 2026-11-06 | veromoda.no | weak evidence re-check |
 | 2026-11-06 | veromoda.se | weak evidence re-check |
+| 2026-12-21 | atlas-label.com | weak evidence re-check |
+| 2026-12-21 | motherhood.com | weak evidence re-check |
