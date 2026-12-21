@@ -11,6 +11,7 @@
 ||abbracciolingerie.com^
 ||aboutwaves.de^
 ||abysseofficial.com.au^
+||abysseofficial.com^
 ||achermannsport.ch^
 ||activetruth.com.au^
 ||adamandeve.com^
@@ -37,6 +38,7 @@
 ||aikyou.de^
 ||aio.lv^
 ||airemolino.com.ar^
+||ajeworld.com^
 ||albamoda.de^
 ||albert-kreuz.com^
 ||albert-kreuz.de^
@@ -45,6 +47,7 @@
 ||albionfit.com^
 ||ale-bielizna.pl^
 ||alexysexy.com^
+||aleyani-swimwear.ch^
 ||alignswim.com^
 ||allensswimwear.co.uk^
 ||allihalla.com^
@@ -79,6 +82,7 @@
 ||amour-fou.at^
 ||amplebosom.com^
 ||analingerie.net^
+||anaono.com^
 ||ancientkallos.com^
 ||andalous-dessous.de^
 ||andi-bagus.com^
@@ -149,8 +153,10 @@
 ||awaythatday.com^
 ||awkflagship.com^
 ||awkflagship.shop^
+||ayjeshop.com^
 ||aytengasson.co.uk^
 ||aytengasson.com^
+||azaleasnyc.com^
 ||baaby.com.au^
 ||babesexy.com^
 ||babylikestopony.com^
@@ -167,6 +173,7 @@
 ||balibras.us^
 ||baliswim.com^
 ||ballarina.de^
+||balzac-paris.com^
 ||bambaswim.ca^
 ||bambaswim.co.nz^
 ||bambaswim.co.uk^
@@ -197,6 +204,7 @@
 ||barenecessities.com^
 ||barenecessities.uk^
 ||barenecessities.us^
+||bareones.com^
 ||barestockholm.com^
 ||baudach-schuster.com^
 ||bawdyloveclothing.com^
@@ -280,6 +288,7 @@
 ||bjornborg.com^
 ||blackboughswim.com^
 ||blackboughswim.ph^
+||blancheintimo.it^
 ||blissclub.com^
 ||bluebella.com.au^
 ||bluebella.com^
@@ -299,6 +308,7 @@
 ||boesebubenclub.at^
 ||boesebubenclub.de^
 ||bogemalingerie.com^
+||boldswim.com^
 ||bonaparteshop.com^
 ||bonbonlingerie.com^
 ||bonbonlingerie.de^
@@ -409,6 +419,7 @@
 ||brasnthings.co.za^
 ||brasnthings.com.au^
 ||brasnthings.com^
+||braspace.com^
 ||brastop.com^
 ||brastory.pl^
 ||bravalingerie.com.au^
@@ -516,6 +527,7 @@
 ||cantiqla.com^
 ||cantonswimsuit.com^
 ||caosintimo.it^
+||caparicaswim.com^
 ||capitalsexy.com.br^
 ||capittana.com^
 ||capriiswim.com^
@@ -523,10 +535,12 @@
 ||caprioscaswimwear.com.au^
 ||carinegilson.com^
 ||carissima.be^
+||carolinak.com^
 ||carolineconstas.com^
 ||carolinesoulbikini.com^
 ||carvaro.it^
 ||carvedesigns.com^
+||casaraki.com^
 ||cazaro-lingerie.com^
 ||ceaceaswimwear.com^
 ||celenaboutique.ch^
@@ -565,10 +579,12 @@
 ||chantellelingerie.it^
 ||chantellelingerie.jp^
 ||chantellelingerie.se^
+||charliemae.com.au^
 ||chat18.sexy^
 ||chaudeswimwear.com^
 ||cheekicollection.com^
 ||cherieamour.com^
+||cherrykitten.com^
 ||chite-lingerie.com^
 ||chouchouintimates.com^
 ||christineleduc.be^
@@ -577,6 +593,7 @@
 ||christineleduc.nl^
 ||christineleduc.pl^
 ||christineleduc.uk^
+||christinelingerie.com^
 ||christopheresber.com.au^
 ||chromat.co^
 ||chubrubclothing.com^
@@ -634,6 +651,7 @@
 ||coucouintimates.com^
 ||couplesexy.com^
 ||creasestudios.com^
+||cuccia.co^
 ||culpritunderwear.com^
 ||cultgaia.com^
 ||cultira.com^
@@ -675,6 +693,7 @@
 ||dekotaswim.com.au^
 ||dekotaswim.com^
 ||demillus.com.br^
+||dentelleintimates.com^
 ||desi-sexy.info^
 ||desportivo.at^
 ||desportivo.be^
@@ -714,9 +733,12 @@
 ||dippindaisys.com^
 ||dirtypantysex.com^
 ||dirtysexyprettyfun.com^
+||disturbia.co.uk^
 ||ditavonteeselingerie.com^
 ||divasboudoir.com^
 ||dkactive.com^
+||dogoodsurfclub.com^
+||dogoodswimwear.com^
 ||dollhousebikinis.com^
 ||dollskill.com^
 ||doppeld.de^
@@ -734,6 +756,7 @@
 ||dreamgirlofficial.com^
 ||drunterwelt-dessous.de^
 ||dubiobikinis.com^
+||duciel.studio^
 ||dupontetdupont.eu^
 ||dupontetdupont.nl^
 ||duskii.com.au^
@@ -752,6 +775,7 @@
 ||ecointimates.com.au^
 ||ecointimates.com^
 ||edgeobeyond.com^
+||edikted.com^
 ||egoist.de^
 ||eighthmermaid.com^
 ||elegando.de^
@@ -816,6 +840,7 @@
 ||esmina-deluxe-wear.com^
 ||esotiq.com^
 ||esotiq.pl^
+||espirituswimwear.com^
 ||esterella.nl^
 ||etam.co.uk^
 ||etam.com^
@@ -830,6 +855,7 @@
 ||extremeintimo.com^
 ||fabiofarini.de^
 ||fae.house^
+||fairharborclothing.com^
 ||fairkleidet.com^
 ||fairtragen.at^
 ||fairtragen.de^
@@ -895,6 +921,7 @@
 ||flirtysexylittlethings.com^
 ||floralastraioli.com^
 ||flowintimates.com^
+||flyinglovebirds.de^
 ||focenza.com^
 ||foreverandaday.com.au^
 ||foreverandadayintimates.com^
@@ -910,6 +937,7 @@
 ||frauleinannie.com^
 ||frauleinannie.de^
 ||fredericks.com^
+||frenchbikini.com.au^
 ||freya-lingerie.co.nz^
 ||freya-lingerie.co.uk^
 ||freya-lingerie.com.au^
@@ -939,6 +967,7 @@
 ||funkysimplicity.com^
 ||funkysimplicity.nl^
 ||gabrielleswimwear.com^
+||galamaar.com^
 ||gambetta-lingerie.com^
 ||gatta.com^
 ||gatta.pl^
@@ -977,6 +1006,7 @@
 ||gotyu-underwear.com^
 ||gransexy.com^
 ||green-guerillas.de^
+||greenleeswim.com^
 ||gsexy.com.br^
 ||gsparisbeauty.com^
 ||gudrunsjoden.at^
@@ -1027,6 +1057,7 @@
 ||hanesaustralasia.com^
 ||hangloose.com.br^
 ||hankypanky.com^
+||hanro.co.uk^
 ||hanro.com^
 ||hapari.com^
 ||happy-size.nl^
@@ -1049,6 +1080,7 @@
 ||heine.de^
 ||heinrichs.shop^
 ||helenpiece.com^
+||heliophiliastore.com^
 ||heo69.tube^
 ||herroom.com^
 ||hertie.de^
@@ -1056,6 +1088,7 @@
 ||hey-honey.fr^
 ||heymavens.com^
 ||hiddenagendalingerie.co.uk^
+||hiddenintimates.com^
 ||high-feelings.com^
 ||high-feelings.de^
 ||hindisexyvideo.me^
@@ -1121,6 +1154,7 @@
 ||illusionslingerie.com.au^
 ||ilovebikini.it^
 ||iminxx.com^
+||imlingerie.com.au^
 ||impishlee.com^
 ||inamorataswim.com^
 ||inamoratawoman.com^
@@ -1202,6 +1236,7 @@
 ||katesandsbeachwear.com^
 ||katharinalou.com^
 ||katthelabel.com^
+||katzarra.com^
 ||kayserlingerie.com.au^
 ||kerstins-landhausmode.de^
 ||kevabykevaj.com^
@@ -1210,6 +1245,7 @@
 ||kikidemontparnasse.com^
 ||kikidm.com^
 ||kikki-g.com^
+||killstar.com^
 ||kilobrava.com^
 ||kindredbravely.com^
 ||kindredofireland.com^
@@ -1246,6 +1282,7 @@
 ||kyrialingerie.com^
 ||la-mer.pt^
 ||la-mesma.com^
+||laaraswim.com^
 ||lablanca.com^
 ||lace-lingerie.com^
 ||lace-lingerie.nl^
@@ -1269,6 +1306,8 @@
 ||laperla.com^
 ||laplayadelago.com^
 ||laplayaescort.cl^
+||laporteswim.com^
+||lar.studio^
 ||lareveche.com^
 ||lareveche.it^
 ||lasanzalingerie.com^
@@ -1336,6 +1375,7 @@
 ||leslipfrancais.co.uk^
 ||leslipfrancais.de^
 ||leslipfrancais.fr^
+||lessismore.com.tr^
 ||letsswim.co^
 ||li-vy.com^
 ||liandra.com.au^
@@ -1363,6 +1403,7 @@
 ||lindex.com^
 ||lineaintima.ca^
 ||lingerie-alley.com^
+||lingerie-caroline.fr^
 ||lingerie-carrade.com^
 ||lingerie-carrade.fr^
 ||lingerie-heaven.nl^
@@ -1470,6 +1511,7 @@
 ||luamorena.com.br^
 ||lulifama.com^
 ||lulus.com^
+||lunab.com.tr^
 ||lunasplendida.com^
 ||lunasplendida.es^
 ||lunasplendida.it^
@@ -1478,6 +1520,7 @@
 ||lupo.com.br^
 ||luvahuva.co.uk^
 ||luxenoir.com^
+||luzcollections.com^
 ||lybethras.com.br^
 ||lybethras.com^
 ||lynlingerie.ch^
@@ -1500,6 +1543,7 @@
 ||magicbodyfashion.com^
 ||maidenform.com^
 ||maindesign.ch^
+||mairaswimwear.com^
 ||maison-close.com^
 ||maisonlejaby.com^
 ||maisonrogue.com^
@@ -1553,8 +1597,11 @@
 ||meinstyle.eu^
 ||melissasimoneswim.com^
 ||melonlimonbeach.com^
+||menandunderwear.com^
 ||mensunderwearstore.com^
 ||mensunderwearstore.nl^
+||mercilingerie.com^
+||mermaidsboutique.com^
 ||mesdessous.fr^
 ||meshki.com.au^
 ||meshki.com^
@@ -1579,12 +1626,15 @@
 ||mimiholliday.com^
 ||mimoli-dessous.de^
 ||mimundosexy.com^
+||minca.com.tr^
+||mingalondon.com^
 ||minimale-animale.com^
 ||minimaleanimale.com^
 ||minnowbathers.com^
 ||miraclesuit.com^
 ||mirsexy.com^
 ||miselabel.com^
+||misplacedstore.com^
 ||miss-perfect.shop^
 ||missbikini.com^
 ||missbikini.it^
@@ -1641,17 +1691,22 @@
 ||montceswim.com^
 ||monteandlou.com^
 ||montelleintimates.com^
+||mood-lingerie.com^
 ||morangobrasil.com.br^
 ||morenarosa.com.br^
 ||morenarosa.jp^
 ||morethansocks.nl^
+||motelrocks.com^
+||movomstore.com^
 ||moxyintimates.com^
 ||mr-mrs-love.de^
 ||mujeresdesnudasenlaplaya.com^
 ||museboutique.co.nz^
 ||my-kleidung.de^
 ||my-new-bikini.de^
+||mybeachyside.com^
 ||mybrazilianshop.com^
+||myintimacy.com^
 ||mykrines.com^
 ||myla.com^
 ||mylorals.com^
@@ -1664,9 +1719,11 @@
 ||mysexynudes.com^
 ||mysexyshop.com^
 ||mysiella.com^
+||mysso.mx^
 ||mystic-store.com^
 ||mystic-store.de^
 ||mysticlingeriestore.com^
+||na-kd.com^
 ||nadelspitze.net^
 ||nadinlenceria.com^
 ||naiabeach.com^
@@ -1687,12 +1744,14 @@
 ||naughtyknickers.com^
 ||naughtypeach23.com^
 ||navabeachwear.com.br^
+||nayarea.com^
 ||nbielizna.pl^
 ||nedeto.de^
 ||nedeto.nl^
 ||negativeunderwear.com^
 ||nekidswimwear.com^
 ||nenes-paris.com^
+||neptunesboutique.com^
 ||nerdporn.sexy^
 ||netlingeri.com^
 ||netlingeri.de^
@@ -1709,6 +1768,8 @@
 ||niamhgalea.com^
 ||nicdelmar.com^
 ||nicounderwear.com^
+||nikkisbeachhouse.com^
+||ninavlingerie.com^
 ||ninavonc.com^
 ||ninavonc.de^
 ||ninety-9.de^
@@ -1721,6 +1782,7 @@
 ||nookini.com^
 ||noppies.com^
 ||nordmeerjungfrau.de^
+||normakamali.com^
 ||notbasics.co.uk^
 ||nouvelle-dessous.de^
 ||novahswimwear.com^
@@ -1798,6 +1860,7 @@
 ||outletdelbikini.com^
 ||outletdessous.de^
 ||oxbowshop.com^
+||oyeswimwear.com^
 ||oysho.com^
 ||ozellaswim.com^
 ||paindesucre.com^
@@ -1809,6 +1872,7 @@
 ||palorosabeachwear.co^
 ||panache-lingerie.com^
 ||panachelingerie.com^
+||pango-pangoswimwear.com^
 ||pansy.co^
 ||pantee.co.uk^
 ||pantiescollection.net^
@@ -1831,6 +1895,7 @@
 ||pariser-mode.de^
 ||passion-deutschland.de^
 ||passionata.com^
+||patbo.com^
 ||paulina-umstandsmode.de^
 ||paulylingerie.com^
 ||pauroman.mx^
@@ -1848,9 +1913,11 @@
 ||philotes.nl^
 ||phimsexy.blog^
 ||phimsexy.pro^
+||picture-organic-clothing.com^
 ||picxsexy.com^
 ||pijamasnoctambula.com.ar^
 ||pinaysexy.com^
+||pitangasp.com.br^
 ||playfulpromises.com^
 ||playtexbras.com^
 ||pleasureandfun.nl^
@@ -1870,9 +1937,11 @@
 ||pradloskiny.cz^
 ||praenyc.com^
 ||prestigeintimo.it^
+||prettycorsets.co.nz^
 ||prettylittlething.com^
 ||prettylittlething.us^
 ||primadonna.com^
+||primarystore.com.au^
 ||princessetamtam.com^
 ||princesspolly.com^
 ||prismlondon.com^
@@ -1911,7 +1980,9 @@
 ||rigbyandpeller.co.uk^
 ||rigbyandpeller.com^
 ||rigbyandpeller.de^
+||rimoneparis.com^
 ||rinascimento.com^
+||riodesol.com^
 ||rioswimshop.com^
 ||riotswim.com^
 ||ripcurl.ca^
@@ -1958,7 +2029,9 @@
 ||s-world.at^
 ||sagesunder.com^
 ||sageswm.com^
+||sahajalingerie.pl^
 ||saintbasics.com^
+||saintedsisters.com^
 ||saintmaloplage.com^
 ||saintsomebody.com.au^
 ||sakuranna.com^
@@ -1968,6 +2041,7 @@
 ||saltandsunscreen.com^
 ||saltgypsy.com^
 ||saltiswimwear.co.za^
+||saltyjohnson.com.au^
 ||saltykinis.com^
 ||saltymermaid.com^
 ||samelosangeles.com^
@@ -1984,6 +2058,8 @@
 ||santamonicalingerie.com^
 ||sapph.com^
 ||sardaworld.com^
+||saturdayswimwear.com^
+||saturdaythelabel.com^
 ||sauceswim.com^
 ||savagex.co.uk^
 ||savagex.com^
@@ -2014,6 +2090,8 @@
 ||sedusia.de^
 ||seide-pur.de^
 ||selmarklingerie.com^
+||sensigraves.com^
+||sensigravesswim.com^
 ||sensual-fashion.de^
 ||setactive.co^
 ||sewlocalph.com^
@@ -2203,11 +2281,13 @@
 ||shop-dirt.com^
 ||shop-klausmann-schuhe-sport.de^
 ||shopakira.com^
+||shoparrisco.com^
 ||shopaverie.com^
 ||shopbtemptd.com^
 ||shopcherri.com^
 ||shopcider.com^
 ||shopcuup.com^
+||shopdoen.com^
 ||shopfollowsuit.com^
 ||shoplabellaintimates.com^
 ||shoplikeyougiveadamn.com^
@@ -2227,10 +2307,12 @@
 ||simple-dress.de^
 ||simplybe.co.uk^
 ||simplybeach.com^
+||simplycris.com^
 ||simplyhosieryonline.co.uk^
 ||simplyloveit.co.uk^
 ||simplyloveit.de^
 ||simplyswim.com^
+||sirendoll.com.au^
 ||sirthelabel.com^
 ||sistersandco.com^
 ||sixty6.de^
@@ -2240,7 +2322,11 @@
 ||skiny.com^
 ||slateswim.com^
 ||sliponline.nl^
+||sloactive.com^
 ||sloggishop.com^
+||smithbowenorganic.com^
+||smittenkitten.com.au^
+||smittenkittenlingerie.com^
 ||smoon-lingerie.com^
 ||smoon-lingerie.fr^
 ||smth-underwear.at^
@@ -2271,6 +2357,7 @@
 ||sophieolivia-lingerie.com^
 ||sophiestone.nl^
 ||sososwim.com^
+||sottobrand.com^
 ||souszy.com.au^
 ||southbeachswimsuits.com^
 ||soyuar.de^
@@ -2280,6 +2367,7 @@
 ||spicylingerie.com^
 ||spirit-girl.com^
 ||spiritgirl.co.za^
+||splashswimwear.com.au^
 ||sport-boeckmann.de^
 ||sport-ehnert.de^
 ||sport-korting.nl^
@@ -2335,6 +2423,7 @@
 ||surfstitch.nl^
 ||surfstitch.us^
 ||susa-shop.de^
+||susanhunter.ie^
 ||susenso.nl^
 ||suspirointimo.com.br^
 ||suzyblacknyc.com^
@@ -2357,6 +2446,7 @@
 ||syrn.com^
 ||syrupunderwear.com^
 ||ta3swim.com^
+||taliacollins.co.uk^
 ||tallulahlove.com^
 ||tanyataylor.com^
 ||tasexy.com^
@@ -2369,16 +2459,19 @@
 ||the-bikini.com^
 ||thebeachcompany.in^
 ||thebikinishop.ie^
+||thebikinishoppe.com^
 ||thebrashop.com^
 ||thecoolhour.com^
 ||thecoolhour.jp^
 ||thefoundation.com.au^
 ||theirnibs.com^
+||theknicker.com^
 ||thelingeriestoreuk.com^
 ||thelittlebracompany.com^
 ||theonetwo.com.au^
 ||theonetwo.com^
 ||thereformation.com^
+||thesaltwatercollective.com^
 ||theseea.com^
 ||thesummerhouse.in^
 ||theunderargument.com^
@@ -2445,6 +2538,7 @@
 ||ukrainie.sexy^
 ||uksexybabes.com^
 ||uktights.com^
+||ullajohnson.com^
 ||ullapopken.com^
 ||uluunderwear.com^
 ||unapluma.com^
@@ -2531,6 +2625,7 @@
 ||vipnudesexygirls.com^
 ||viralsexyvideo.com^
 ||vitaminaswim.com^
+||vitaminseamiami.com^
 ||vitego-shop.de^
 ||vivisence.com^
 ||vixpaulahermanny.com^
@@ -2538,6 +2633,7 @@
 ||volcom.com^
 ||vplstore.com^
 ||vrsh-ambition.de^
+||vybswim.com^
 ||wacoal-america.com^
 ||wacoal.com^
 ||wacoal.fr^
@@ -2560,7 +2656,9 @@
 ||wamaunderwear.com^
 ||warehouse-one.de^
 ||warners.com^
+||waterlust.com^
 ||waverleyswim.com^
+||we-ar.com^
 ||wearcommando.com^
 ||wearembrace.ca^
 ||wearembrace.com^
@@ -2575,6 +2673,7 @@
 ||wenz.at^
 ||wenz.de^
 ||wenz.nl^
+||wetpanties.pics^
 ||wewearequal.com^
 ||whatkatiedid.com^
 ||whatsherface.ca^
@@ -2582,6 +2681,7 @@
 ||whitefoxboutique.com^
 ||whitesandsswim.com^
 ||wickedweasel.com^
+||wildislesswim.com^
 ||wildnesslingerie.com^
 ||wildsecrets.co.nz^
 ||wildsecrets.com.au^
@@ -2603,6 +2703,7 @@
 ||womensecret.com^
 ||wonderbra.ca^
 ||wonderbra.co.uk^
+||woodlikeocean.com^
 ||woolona.de^
 ||workingirlslingerie.com^
 ||wundercurves.com^

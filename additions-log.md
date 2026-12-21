@@ -2664,3 +2664,104 @@
 | 2026-12-21 | sexyshoes.com | 1 | home page |
 | 2026-12-21 | dialsexy.fr | 1 | home page |
 | 2026-12-21 | adultvibeslingerie.com | 1 | domain name |
+| 2026-12-21 | abysseofficial.com | 1 | home page, collections list |
+| 2026-12-21 | aleyani-swimwear.ch | 1 | home page |
+| 2026-12-21 | anaono.com | 1 | home page, collections list |
+| 2026-12-21 | azaleasnyc.com | 1 | home page, collections list |
+| 2026-12-21 | bareones.com | 1 | home page |
+| 2026-12-21 | boldswim.com | 1 | products list |
+| 2026-12-21 | charliemae.com.au | 1 | home page, collections list |
+| 2026-12-21 | cuccia.co | 1 | home page, collections list |
+| 2026-12-21 | dentelleintimates.com | 1 | home page |
+| 2026-12-21 | frenchbikini.com.au | 1 | home page |
+| 2026-12-21 | heliophiliastore.com | 1 | home page, collections list |
+| 2026-12-21 | imlingerie.com.au | 1 | home page |
+| 2026-12-21 | laaraswim.com | 1 | home page, collections list |
+| 2026-12-21 | lessismore.com.tr | 1 | home page |
+| 2026-12-21 | braspace.com | 1 | home page |
+| 2026-12-21 | mairaswimwear.com | 1 | home page |
+| 2026-12-21 | mercilingerie.com | 1 | home page |
+| 2026-12-21 | christinelingerie.com | 1 | home page |
+| 2026-12-21 | flyinglovebirds.de | 1 | home page |
+| 2026-12-21 | duciel.studio | 1 | home page |
+| 2026-12-21 | casaraki.com | 1 | collections list |
+| 2026-12-21 | carolinak.com | 1 | collections list |
+| 2026-12-21 | dogoodsurfclub.com | 1 | home page, collections list |
+| 2026-12-21 | dogoodswimwear.com | 1 | brand decision |
+| 2026-12-21 | espirituswimwear.com | 1 | home page |
+| 2026-12-21 | galamaar.com | 1 | products list |
+| 2026-12-21 | katzarra.com | 1 | collections list |
+| 2026-12-21 | killstar.com | 1 | home page, collections list |
+| 2026-12-21 | disturbia.co.uk | 1 | home page |
+| 2026-12-21 | edikted.com | 1 | home page, collections list |
+| 2026-12-21 | cherrykitten.com | 1 | home page |
+| 2026-12-21 | hanro.co.uk | 1 | collections list |
+| 2026-12-21 | laporteswim.com | 1 | home page |
+| 2026-12-21 | lar.studio | 1 | collections list |
+| 2026-12-21 | lunab.com.tr | 1 | home page |
+| 2026-12-21 | luzcollections.com | 1 | collections list |
+| 2026-12-21 | caparicaswim.com | 1 | home page |
+| 2026-12-21 | ajeworld.com | 1 | collections list |
+| 2026-12-21 | ayjeshop.com | 1 | home page |
+| 2026-12-21 | mermaidsboutique.com | 1 | collections list |
+| 2026-12-21 | minca.com.tr | 1 | home page, collections list |
+| 2026-12-21 | misplacedstore.com | 1 | sitemap |
+| 2026-12-21 | mood-lingerie.com | 1 | home page |
+| 2026-12-21 | movomstore.com | 1 | home page |
+| 2026-12-21 | mybeachyside.com | 1 | collections list |
+| 2026-12-21 | mysso.mx | 1 | home page, collections list |
+| 2026-12-21 | neptunesboutique.com | 1 | home page |
+| 2026-12-21 | nikkisbeachhouse.com | 1 | home page |
+| 2026-12-21 | normakamali.com | 1 | collections list |
+| 2026-12-21 | oyeswimwear.com | 1 | home page, collections list |
+| 2026-12-21 | patbo.com | 1 | home page |
+| 2026-12-21 | primarystore.com.au | 1 | home page |
+| 2026-12-21 | rimoneparis.com | 1 | home page |
+| 2026-12-21 | riodesol.com | 1 | home page |
+| 2026-12-21 | sahajalingerie.pl | 1 | home page |
+| 2026-12-21 | saintedsisters.com | 1 | home page |
+| 2026-12-21 | saltyjohnson.com.au | 1 | home page |
+| 2026-12-21 | saturdayswimwear.com | 1 | home page, collections list |
+| 2026-12-21 | saturdaythelabel.com | 1 | home page |
+| 2026-12-21 | sirendoll.com.au | 1 | home page |
+| 2026-12-21 | sloactive.com | 1 | home page |
+| 2026-12-21 | smithbowenorganic.com | 1 | home page |
+| 2026-12-21 | smittenkittenlingerie.com | 1 | home page |
+| 2026-12-21 | smittenkitten.com.au | 1 | brand decision |
+| 2026-12-21 | sottobrand.com | 1 | home page |
+| 2026-12-21 | splashswimwear.com.au | 1 | home page |
+| 2026-12-21 | susanhunter.ie | 1 | home page |
+| 2026-12-21 | taliacollins.co.uk | 1 | home page |
+| 2026-12-21 | thebikinishoppe.com | 1 | home page |
+| 2026-12-21 | theknicker.com | 1 | home page |
+| 2026-12-21 | ullajohnson.com | 1 | collections list |
+| 2026-12-21 | vybswim.com | 1 | home page |
+| 2026-12-21 | waterlust.com | 1 | collections list |
+| 2026-12-21 | wildislesswim.com | 1 | home page |
+| 2026-12-21 | woodlikeocean.com | 1 | home page |
+| 2026-12-21 | we-ar.com | 1 | home page |
+| 2026-12-21 | wetpanties.pics | 1 | home page |
+| 2026-12-21 | mingalondon.com | 1 | products list |
+| 2026-12-21 | motelrocks.com | 1 | home page |
+| 2026-12-21 | shoparrisco.com | 1 | home page, collections list |
+| 2026-12-21 | shopdoen.com | 1 | collections list |
+| 2026-12-21 | thesaltwatercollective.com | 1 | home page |
+| 2026-12-21 | vitaminseamiami.com | 1 | home page |
+| 2026-12-21 | sensigraves.com | 1 | home page |
+| 2026-12-21 | sensigravesswim.com | 1 | brand decision |
+| 2026-12-21 | picture-organic-clothing.com | 1 | collections list |
+| 2026-12-21 | nayarea.com | 1 | collections list |
+| 2026-12-21 | pitangasp.com.br | 1 | sitemap |
+| 2026-12-21 | myintimacy.com | 1 | home page |
+| 2026-12-21 | pango-pangoswimwear.com | 1 | home page |
+| 2026-12-21 | lingerie-caroline.fr | 1 | home page |
+| 2026-12-21 | menandunderwear.com | 1 | home page |
+| 2026-12-21 | na-kd.com | 2 | sitemap |
+| 2026-12-21 | balzac-paris.com | 1 | search snippet |
+| 2026-12-21 | fairharborclothing.com | 1 | search snippet |
+| 2026-12-21 | simplycris.com | 1 | search snippet |
+| 2026-12-21 | greenleeswim.com | 1 | search snippet |
+| 2026-12-21 | blancheintimo.it | 1 | search snippet |
+| 2026-12-21 | hiddenintimates.com | 1 | search snippet |
+| 2026-12-21 | ninavlingerie.com | 1 | search snippet |
+| 2026-12-21 | prettycorsets.co.nz | 1 | search snippet |
