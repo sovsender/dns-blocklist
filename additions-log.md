@@ -2652,3 +2652,11 @@
 | 2026-12-21 | citychiconline.com | 2 | third-party sources |
 | 2026-12-21 | lingeriestyling.be | 1 | search snippet, domain name |
 | 2026-12-21 | nedeto.nl | 1 | search snippet |
+| 2026-12-21 | awkflagship.shop | 1 | brand decision |
+| 2026-12-21 | harathelabel.com | 1 | brand decision |
+| 2026-12-21 | icaniwill.at | 1 | brand decision |
+| 2026-12-21 | mona-mode.at | 2 | brand decision |
+| 2026-12-21 | running-point.de | 1 | brand decision |
+| 2026-12-21 | wenz.at | 2 | brand decision |
+| 2026-12-21 | wenz.nl | 2 | brand decision |
+| 2026-12-21 | sexytales.ru | 1 | brand decision |

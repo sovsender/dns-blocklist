@@ -148,6 +148,7 @@
 ||awaveawake.com^
 ||awaythatday.com^
 ||awkflagship.com^
+||awkflagship.shop^
 ||aytengasson.co.uk^
 ||aytengasson.com^
 ||baaby.com.au^
@@ -1031,6 +1032,7 @@
 ||happy-undies.com^
 ||hara.earth^
 ||harathelabel.co^
+||harathelabel.com^
 ||harperwilde.com^
 ||hatchcollection.com^
 ||hauteflair.com^
@@ -1110,6 +1112,7 @@
 ||hypeneedz.com^
 ||i-miss-sophie.de^
 ||iamevgenia.com^
+||icaniwill.at^
 ||icaniwill.de^
 ||icaniwill.nl^
 ||icone-lingerie.com^
@@ -1622,6 +1625,7 @@
 ||mollyandmy.pl^
 ||momsexyporn.com^
 ||momsexyvideo.com^
+||mona-mode.at^
 ||mona-mode.nl^
 ||mona.de^
 ||monamoda.at^
@@ -1945,6 +1949,7 @@
 ||rudiebody.com^
 ||rudigernreich.com^
 ||running-point.co.uk^
+||running-point.de^
 ||russiasexygirls.com^
 ||rusty.com.au^
 ||rvca.com^
@@ -2155,6 +2160,7 @@
 ||sexystyle.eu^
 ||sexysuche.de^
 ||sexytales.cc^
+||sexytales.ru^
 ||sexytalk.tv^
 ||sexytamilvideos.com^
 ||sexyteenerotic.net^
@@ -2564,7 +2570,9 @@
 ||wearsubset.com^
 ||weekday.com^
 ||welovefunfit.com^
+||wenz.at^
 ||wenz.de^
+||wenz.nl^
 ||wewearequal.com^
 ||whatkatiedid.com^
 ||whatsherface.ca^
