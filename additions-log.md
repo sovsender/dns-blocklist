@@ -2660,3 +2660,7 @@
 | 2026-12-21 | wenz.at | 2 | brand decision |
 | 2026-12-21 | wenz.nl | 2 | brand decision |
 | 2026-12-21 | sexytales.ru | 1 | brand decision |
+| 2026-12-21 | sexypg888.com | 1 | home page |
+| 2026-12-21 | sexyshoes.com | 1 | home page |
+| 2026-12-21 | dialsexy.fr | 1 | home page |
+| 2026-12-21 | adultvibeslingerie.com | 1 | domain name |
