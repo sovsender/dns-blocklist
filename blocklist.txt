@@ -581,6 +581,7 @@
 ||chubrubclothing.com^
 ||ciamaritima.com.br^
 ||citychic.com.au^
+||citychiconline.com^
 ||clarebare.com^
 ||classicshapewear.com^
 ||cleonie.com.au^
@@ -612,6 +613,7 @@
 ||coralistswimwear.com^
 ||coralsecret.com^
 ||corset-story.com^
+||corsetcamroom.com^
 ||corsetdeal.co.uk^
 ||corsetdeal.com^
 ||corseteriacolmena.es^
@@ -803,6 +805,7 @@
 ||erlich-textil.ch^
 ||erlich-textil.com^
 ||erlich-textil.de^
+||erotictreasure.nl^
 ||erotiekvoordeel.nl^
 ||erotikmarkt.ch^
 ||erotiko.de^
@@ -937,6 +940,7 @@
 ||gambetta-lingerie.com^
 ||gatta.com^
 ||gatta.pl^
+||gaysexyboys.com^
 ||gemmaleesuits.com^
 ||gemmaleewetsuits.com^
 ||gentlewear.de^
@@ -1396,6 +1400,7 @@
 ||lingeriepakistan.com^
 ||lingeriesg.com^
 ||lingeriestore.ro^
+||lingeriestyling.be^
 ||lingeriestyling.com^
 ||lingerieunderworld.com^
 ||lingeriextc.com^
@@ -1680,6 +1685,7 @@
 ||navabeachwear.com.br^
 ||nbielizna.pl^
 ||nedeto.de^
+||nedeto.nl^
 ||negativeunderwear.com^
 ||nekidswimwear.com^
 ||nenes-paris.com^
