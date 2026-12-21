@@ -53,6 +53,7 @@ a-dam.com 2026-11-02
 a-dobra.ru 2026-12-07
 aabne-samlinger.dk 2026-11-02
 aandeslinger.nl 2026-11-02
+aardes.com 2026-12-21
 aavaswim.com 2026-11-02
 ab-versand.de 2026-11-02
 abercrombie.com 2026-11-01
@@ -142,6 +143,7 @@ alasolas.com 2026-11-23
 albdraufgaenger.de 2026-12-14
 alberonatur.de 2026-11-23
 alcafashion.com 2026-12-14
+alchemyworks.us 2026-12-21
 aldabra.hu 2026-12-07
 alemais.com 2026-11-02
 aleph.nkp.cz 2026-11-02
@@ -171,6 +173,7 @@ alm-fesch.com 2026-11-02
 almadesal.com 2026-12-14
 almernaluxury.de 2026-11-02
 alo.co 2026-11-30
+aloeswimwear.com 2026-12-21
 alpaka-store.de 2026-11-03
 alpecimbra.it 2026-12-07
 alpenwahnsinn.de 2026-11-02
@@ -241,6 +244,7 @@ aplace.com 2026-12-14
 apneeswimwear.com 2026-12-21
 apnews.com 2026-11-30
 apobra.org 2026-12-07
+apolisglobal.com 2026-12-21
 apotheekcobra.be 2026-12-07
 apotheke-holzgerlingen.de 2026-11-02
 app.link 2026-11-23
@@ -380,6 +384,7 @@ bali.com 2026-11-23
 balibras.de 2026-11-02
 baliintimates.com 2026-11-02
 balingen.de 2026-11-02
+balisurfoutlet.com 2026-12-21
 ballantynes.co.nz 2026-11-03
 ballarina.com 2026-11-02
 ballarina.nl 2026-11-02
@@ -512,6 +517,7 @@ bettwaesche-mit-stil.de 2026-12-07
 betzshop.de 2026-12-14
 beyondthesea.com.au 2026-12-07
 bfl-versand.de 2026-11-03
+bgsbali.com 2026-12-21
 bharat-apparel.com 2026-11-02
 bhbugeln.de 2026-11-02
 bhg.com.au 2026-11-23
@@ -573,6 +579,7 @@ bleed-clothing.com 2026-12-21
 bleiwaesche.de 2026-12-14
 blingee.com 2026-11-02
 blogspot.com 2026-11-06
+bloodnbone.com 2026-12-21
 bloomingdales.com 2026-11-09
 blossom-online.nl 2026-12-14
 blstringer.co.nz 2026-11-06
@@ -624,6 +631,7 @@ borderswimming.org 2026-11-06
 bosmenshop.nl 2026-12-14
 botanicaworkshop.com 2026-11-30
 boudoir-perfumes.gr 2026-11-02
+bougainvillea.london 2026-12-21
 boujeefitshapewear.com 2026-12-07
 bounceexchange.com 2026-11-23
 bouncex.net 2026-11-23
@@ -660,7 +668,9 @@ bro-bra.jp 2026-11-02
 broadsheet.com 2026-11-23
 broadsheet.com.au 2026-11-23
 brobible.com 2026-11-02
+brooksrunning.com 2026-12-21
 brookthere.com 2026-11-30
+broomestgeneral.com 2026-12-21
 brownbrothers.io 2026-11-23
 brownsfashion.com 2026-11-02
 brownthomas.com 2026-11-03
@@ -668,6 +678,7 @@ browsehappy.com 2026-11-30
 bruegelmann.de 2026-12-14
 bruno-kleine.de 2026-12-14
 brustring-forum.de 2026-11-06
+bseductive.com 2026-12-21
 bsky.app 2026-11-23
 bstaendig.at 2026-11-02
 btemptd.co.uk 2026-11-02
@@ -753,6 +764,7 @@ catalinaswim.com 2026-11-02
 catalogue.bnf.fr 2026-11-02
 caughtinthecrossfire.com 2026-11-02
 causecapitalism.com 2026-11-02
+cawleystudio.com 2026-12-21
 cbc.ca 2026-11-02
 cbgverzamelingen.nl 2026-11-02
 cbs.com 2026-11-30
@@ -827,6 +839,7 @@ ckaro.in 2026-11-23
 ckassets.com 2026-11-30
 cku.com 2026-11-02
 clara-rossini.com 2026-11-23
+clarev.com 2026-12-21
 claridadpalabra.es 2026-12-07
 clarity.ms 2026-12-07
 clarofibra.com.br 2026-12-07
@@ -1463,6 +1476,7 @@ frankbody.com 2026-11-23
 franken-cie.com 2026-12-14
 franklinandeileen.com 2026-12-21
 franklingeneral.com 2026-11-02
+franksldn.co.uk 2026-12-21
 frauwolle.de 2026-12-14
 fravega.com 2026-11-09
 frdenfilesdessous.cfd 2026-11-30
@@ -1529,6 +1543,7 @@ geislinger.com 2026-11-02
 gelingen.biz 2026-11-02
 genny.com 2026-11-01
 gentlebrands.nl 2026-12-14
+gentlewench.com 2026-12-21
 gents.nl 2026-12-14
 geogebra.org 2026-12-07
 georgiatheodosiou.com 2026-11-23
@@ -1559,6 +1574,7 @@ gizmodo.com.au 2026-11-02
 gkelite.com 2026-11-02
 glamour.co.za 2026-11-23
 glanzer.at 2026-11-03
+glassworkslondon.com 2026-12-21
 glenfieldmall.co.nz 2026-11-30
 global-standard.org 2026-11-30
 globalexchange.org 2026-11-02
@@ -1651,6 +1667,7 @@ halofitness.eu 2026-12-14
 hamamatsu-japan.com 2026-12-07
 hamamdoek.nl 2026-12-14
 hamiltonandhare.com 2026-12-21
+hammerandspear.com 2026-12-21
 hamstringwatch.co.uk 2026-11-06
 handball.de 2026-12-14
 handiplage.fr 2026-11-06
@@ -1685,6 +1702,7 @@ hawaiibusiness.com 2026-11-02
 hawaiireporter.com 2026-11-02
 hawk-assets.co.uk 2026-11-02
 hbscny.org 2026-11-02
+hcxo.shop 2026-12-21
 head.com 2026-11-01
 heartstringscomic.com 2026-11-06
 heavymanners.com 2026-11-30
@@ -1703,6 +1721,7 @@ hemden.de 2026-12-14
 hemdenbox.de 2026-12-14
 hemdvoorhem.nl 2026-11-09
 hemlibra-hcp.com 2026-11-09
+hempblack.com 2026-12-21
 her-line.com 2026-11-02
 heraldscotland.com 2026-11-02
 heraldsun.com.au 2026-11-02
@@ -1950,6 +1969,7 @@ jetset.de 2026-11-02
 jezebel.com 2026-11-02
 jianglingedu.com 2026-11-09
 jns.de 2026-11-02
+joanthestore.com 2026-12-21
 joblinge.de 2026-11-02
 joefresh.com 2026-11-03
 joemerino.com 2026-12-14
@@ -2220,6 +2240,7 @@ lehighvalleylive.com 2026-11-02
 leibkleid.de 2026-12-14
 leicestermercury.co.uk 2026-11-02
 leichlingen.de 2026-11-02
+leilarayvintage.co.uk 2026-12-21
 leipzig-jagd.de 2026-11-03
 leitstelle-reutlingen.de 2026-11-06
 lekalolingerie.com 2026-11-02
@@ -2303,6 +2324,7 @@ linksynergy.com 2026-11-02
 linktr.ee 2026-11-30
 linvosges.com 2026-12-14
 linvosges.de 2026-11-02
+liqbikini.com 2026-12-21
 liquorandleather.com 2026-11-30
 list-manage.com 2026-11-30
 little-dutch.com 2026-11-02
@@ -2324,6 +2346,7 @@ loft.com 2026-11-23
 lojainternetfibra.com.br 2026-12-07
 lokaalharlingen.nl 2026-12-07
 lokiki.com 2026-12-07
+lolaalbavintage.com 2026-12-21
 lolittas.com 2026-11-01
 londonplayagency.uk 2026-11-06
 longitudeswim.com 2026-11-02
@@ -2446,6 +2469,7 @@ mathongo.com 2026-11-02
 matsallehdesign.co 2026-11-23
 matteau-store.com 2026-11-23
 matteau-swim.com 2026-11-02
+matteohome.com 2026-12-21
 maulau.se 2026-11-03
 maxmaillots.org 2026-11-02
 maxmaillots.top 2026-11-02
@@ -2459,6 +2483,7 @@ mcelhinneys.com 2026-11-02
 mediahuisgroup.com 2026-11-06
 mediavine.com 2026-11-30
 medima.de 2026-11-02
+medleyvintage.co.uk 2026-12-21
 medplaya.com 2026-11-06
 meerdanmooi.be 2026-11-23
 mega-asia.com 2026-11-02
@@ -2577,6 +2602,7 @@ mozilla.org 2026-11-23
 mpfshop.se 2026-11-03
 mrf.io 2026-12-07
 mrgsdesigns.com 2026-11-23
+mrktla.com 2026-12-21
 mrplayas.com 2026-11-06
 mrporter.com 2026-11-02
 mrsdeco.com 2026-11-23
@@ -2652,6 +2678,8 @@ neerlondon.com 2026-12-14
 negociosbra.com.br 2026-12-07
 neidlinger.eu 2026-11-02
 neimanmarcus.com 2026-12-14
+neossldn.co.uk 2026-12-21
+nepalesehippie.com 2026-12-21
 nesn.com 2026-11-02
 net-a-porter.com 2026-11-02
 net.au 2026-11-23
@@ -2829,6 +2857,7 @@ openwaterswimming.com 2026-11-02
 openworld.gg 2026-12-07
 openx.net 2026-11-30
 opera.com 2026-12-07
+opioneers.co.uk 2026-12-21
 or.jp 2026-11-06
 orbitpulseplayargent.com 2026-11-16
 orca.com 2026-11-01
@@ -2867,6 +2896,7 @@ owlstore.eu 2026-11-23
 oxfam.org.au 2026-11-02
 oye-plage.fr 2026-11-06
 oystermag.com 2026-11-02
+oysurfapparel.com 2026-12-21
 pacificbrands.com.au 2026-11-02
 pacsun.com 2026-11-01
 paddock-legends.com 2026-11-03
@@ -2892,6 +2922,7 @@ pantyflix.com 2026-11-02
 pantyhose-dolls.com 2026-11-02
 pantyhose-forum.org 2026-11-02
 pantyhosexpress.com 2026-11-16
+pantyraidshop.com 2026-12-21
 paolaamador.com 2026-12-14
 papayaplayaproject.com 2026-11-06
 papermag.com 2026-11-30
@@ -2966,6 +2997,7 @@ phantasia-dessous.de 2026-11-02
 phi1618.fr 2026-12-14
 phillystylemag.com 2026-11-23
 pho-thong.com 2026-11-02
+phoebeenglish.com 2026-12-21
 phokplayapk.ph 2026-12-07
 phx.corporate-ir.net 2026-11-02
 physorg.com 2026-11-02
@@ -3168,6 +3200,7 @@ pnzswim.ru 2026-11-02
 pocolocoswims.com 2026-11-02
 podcasts.apple.com 2026-11-02
 poesiebyjulie.com 2026-12-14
+poketo.com 2026-12-21
 polswim.pl 2026-11-02
 polvorashop.com.ar 2026-11-30
 pommietravels.com 2026-11-23
@@ -3198,6 +3231,8 @@ prelingerlibrary.org 2026-11-02
 prenatal.nl 2026-12-14
 preobra.ru 2026-12-07
 preschoolplayandlearn.com 2026-11-06
+prettiesvenice.com 2026-12-21
+prettygyalbags.com 2026-12-21
 prettypolly.nl 2026-12-14
 preview.ph 2026-11-30
 prf.hn 2026-11-23
@@ -3242,6 +3277,7 @@ publive.online 2026-11-23
 pubmatic.com 2026-11-23
 puettlingen.de 2026-12-07
 pureblueswim.com 2026-11-02
+puredelish.com 2026-12-21
 pushbullet.com 2026-12-07
 pushengage.com 2026-11-23
 puzzleplayapi.com 2026-11-06
@@ -3311,6 +3347,7 @@ redirectingat.com 2026-11-30
 redpalabra.es 2026-12-07
 reebok.com 2026-11-02
 reeceaustralia.com 2026-12-14
+reformschoolrules.com 2026-12-21
 rehaland.com 2026-11-02
 rei.com 2026-12-21
 reiss.com 2026-12-14
@@ -3431,6 +3468,7 @@ sanetta.de 2026-11-02
 sangthongsaraburi.com 2026-11-02
 sans.nl 2026-12-14
 sarahmcarr.com 2026-11-02
+saraslingerie.com 2026-12-21
 sarisari.shopping 2026-11-30
 sasani.shop 2026-11-03
 sassymanila.com 2026-11-30
@@ -3608,6 +3646,7 @@ shopmy.us 2026-12-07
 shoprachelzoe.com 2026-11-23
 shopsablier.com 2026-11-23
 shopunderstatement.de 2026-12-14
+shopyolk.com 2026-12-21
 showbizspy.com 2026-11-02
 showroomprive.nl 2026-12-14
 showslinger.com 2026-11-02
@@ -3722,6 +3761,7 @@ solsticemedia.com.au 2026-11-30
 somethingwicked.co.uk 2026-11-16
 sommelier.futurehybrid.tech 2026-11-23
 somosohlala.com 2026-12-14
+sondrlondon.com 2026-12-21
 sonnecollection.com 2026-12-21
 sonobi.com 2026-11-30
 sophiedeloudi.gr 2026-11-23
@@ -3852,6 +3892,8 @@ stringtheatre.co.uk 2026-11-06
 stringtranslate.com 2026-11-06
 stringydingding.com 2026-11-06
 strplayallu01.cfd 2026-11-06
+studio-kyodai.com 2026-12-21
+studiodarla.com 2026-12-21
 studiofive.jp 2026-11-30
 studiofunction.com 2026-12-21
 studiostack.com 2026-12-07
@@ -4077,6 +4119,7 @@ tangany.com 2026-11-02
 tangaroablue.org 2026-11-02
 tangas3d.com 2026-11-02
 tangaza.ac.ke 2026-11-02
+tann-line.com 2026-12-21
 tantangan365hari.co 2026-11-02
 tapchigiaothong.vn 2026-11-02
 tartanblanketco.com 2026-12-07
@@ -4179,6 +4222,7 @@ thelittlegreenbag.de 2026-12-14
 thelocal.se 2026-11-02
 thelodge-shop.de 2026-11-03
 themagnificentmile.com 2026-11-02
+themake.studio 2026-12-21
 themis-z.com 2026-11-23
 themohs.org 2026-11-02
 thenamestrings.in 2026-12-07
@@ -4214,6 +4258,7 @@ thetakeout.com 2026-11-30
 thethirtiesbygk.com 2026-11-23
 thewalkmag.com 2026-11-23
 thewed.com 2026-11-23
+thewell.la 2026-12-21
 thewest.com.au 2026-11-02
 thewhig.com 2026-11-02
 thewhitecompany.com 2026-12-07
@@ -4256,6 +4301,7 @@ tierschutzverein-reutlingen.de 2026-11-02
 tiger-algebra.com 2026-12-07
 tiger-trading-big-size.de 2026-12-14
 tigerlilyswimwear.com.au 2026-11-02
+tigrathelabel.com 2026-12-21
 tijdloos-lingerie.nl 2026-11-02
 tikatangata.org.nz 2026-11-02
 tiktokeu-cdn.com 2026-12-07
@@ -4414,6 +4460,7 @@ uniquecasinoenlinge.com 2026-11-16
 unishorebedrijfskleding.nl 2026-12-14
 universal.at 2026-11-03
 unpkg.com 2026-11-30
+unselfishlover.com 2026-12-21
 unternehmen-integrieren-fluechtlinge.de 2026-11-02
 unterwear-shopping.de 2026-11-02
 uofeswimming.com 2026-11-06
@@ -4561,6 +4608,7 @@ wear-lively.com 2026-11-30
 weare8.com 2026-11-30
 wearecommando.com 2026-12-07
 wearedublintown.ie 2026-11-30
+wearegooseberry.com 2026-12-21
 wearehah.com 2026-12-21
 wearesandbar.com 2026-11-23
 wearesilentarrow.com 2026-11-09

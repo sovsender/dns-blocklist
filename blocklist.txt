@@ -5,9 +5,11 @@
 ||247lingerie.co^
 ||2sexybikini.com^
 ||5starslingerie.com^
+||69slam.com^
 ||6ixty8ight.com^
 ||77onlineshop.nl^
 ||aainalingerie.com^
+||aanoukisswimwear.com^
 ||abbracciolingerie.com^
 ||aboutwaves.de^
 ||abysseofficial.com.au^
@@ -92,6 +94,7 @@
 ||andressalingerie.com.ar^
 ||anekdotboutique.com^
 ||angelafriedman.com^
+||anielaparys.com^
 ||anita.at^
 ||anita.ch^
 ||anita.com^
@@ -114,6 +117,7 @@
 ||ardene.com^
 ||arkswimwear.com^
 ||armariobscuro.com^
+||arun-wear.com^
 ||asherahswimwear.com^
 ||ashleystewart.com^
 ||asiasexy.net^
@@ -249,6 +253,7 @@
 ||bethrichards.com^
 ||beyondyoga.com^
 ||bfyne.com^
+||bgreen.com^
 ||bhlounge.de^
 ||bhsupport.nl^
 ||bibofashion.de^
@@ -294,6 +299,7 @@
 ||bluebella.com^
 ||bluebella.eu^
 ||bluebella.us^
+||bluecanoe.com^
 ||bluelingerie.co.uk^
 ||blueman.com.br^
 ||blueman.es^
@@ -319,6 +325,7 @@
 ||bonds.com.au^
 ||bongacams-sexy.com^
 ||bongacams.sexy^
+||bonjourbali.co^
 ||bonprix.at^
 ||bonprix.be^
 ||bonprix.ca^
@@ -422,6 +429,7 @@
 ||braspace.com^
 ||brastop.com^
 ||brastory.pl^
+||bravadounderwear.co.uk^
 ||bravalingerie.com.au^
 ||bravalingerie.com^
 ||bravaria.de^
@@ -598,6 +606,7 @@
 ||chromat.co^
 ||chubrubclothing.com^
 ||ciamaritima.com.br^
+||cincin.com^
 ||citychic.com.au^
 ||citychiconline.com^
 ||clarebare.com^
@@ -651,6 +660,7 @@
 ||coucouintimates.com^
 ||couplesexy.com^
 ||creasestudios.com^
+||cro-che.com^
 ||cuccia.co^
 ||culpritunderwear.com^
 ||cultgaia.com^
@@ -754,6 +764,7 @@
 ||dragonflybrand.com^
 ||dreamdessous.com^
 ||dreamgirlofficial.com^
+||driftersurf.com^
 ||drunterwelt-dessous.de^
 ||dubiobikinis.com^
 ||duciel.studio^
@@ -841,6 +852,7 @@
 ||esotiq.com^
 ||esotiq.pl^
 ||espirituswimwear.com^
+||esteemlingeriegroup.ca^
 ||esterella.nl^
 ||etam.co.uk^
 ||etam.com^
@@ -1059,6 +1071,7 @@
 ||hankypanky.com^
 ||hanro.co.uk^
 ||hanro.com^
+||hanyathelabel.com^
 ||hapari.com^
 ||happy-size.nl^
 ||happy-undies.com^
@@ -1549,6 +1562,7 @@
 ||maisonrogue.com^
 ||maisonsl.com^
 ||maiswim.pt^
+||majamas.com^
 ||malenalingerie.it^
 ||malibustrings.com^
 ||mama-tobe.de^
@@ -1669,6 +1683,7 @@
 ||modz.fr^
 ||moesexy.com^
 ||moeva.com^
+||mohawkgeneralstore.com^
 ||mollyandmy.at^
 ||mollyandmy.com^
 ||mollyandmy.de^
@@ -1767,16 +1782,19 @@
 ||newlook.com^
 ||niamhgalea.com^
 ||nicdelmar.com^
+||niconicoswimwear.com^
 ||nicounderwear.com^
 ||nikkisbeachhouse.com^
 ||ninavlingerie.com^
 ||ninavonc.com^
 ||ninavonc.de^
+||ninefootstudio.com^
 ||ninety-9.de^
 ||nixxxe.de^
 ||nkimode.com^
 ||nnidelingerie.com^
 ||nomadsswimwear.com^
+||nomadtribeswim.com^
 ||nonsolointimoshop.it^
 ||noo-paris.com^
 ||nookini.com^
@@ -1804,6 +1822,7 @@
 ||oceanchildswim.com^
 ||oceanfighter.de^
 ||oceansapart.com^
+||oceansoulbali.com^
 ||odabash.com^
 ||oddli.com^
 ||oddobody.com^
@@ -1903,6 +1922,7 @@
 ||peachjohn.co.jp^
 ||peachjohn.com.hk^
 ||peachunderwear.co^
+||peachyden.co.uk^
 ||pearlandcaviar.gr^
 ||perfectcorsetny.com^
 ||perkbykate.com^
@@ -1954,6 +1974,7 @@
 ||qrucifix.com^
 ||queenlingerie.lv^
 ||ragamalak.com^
+||ragoshapewear.com^
 ||raqapparel.com^
 ||rashiworld.com^
 ||ravenandroselingerie.com^
@@ -1985,7 +2006,9 @@
 ||riodesol.com^
 ||rioswimshop.com^
 ||riotswim.com^
+||ripcurl.asia^
 ||ripcurl.ca^
+||ripcurl.co.id^
 ||ripcurl.com.au^
 ||ripcurl.com.br^
 ||ripcurl.com^
@@ -2008,8 +2031,10 @@
 ||roxy-germany.de^
 ||roxy-ireland.ie^
 ||roxy-uk.co.uk^
+||roxy.co.id^
 ||roxy.com.sg^
 ||roxy.com^
+||roxy.eu^
 ||roxyaustralia.com.au^
 ||royal-lounge.eu^
 ||royallingerie.nl^
@@ -2044,7 +2069,9 @@
 ||saltyjohnson.com.au^
 ||saltykinis.com^
 ||saltymermaid.com^
+||saltyswimwear.com.au^
 ||samelosangeles.com^
+||sandradee.co.uk^
 ||sandrasilk.com.au^
 ||sandykay.de^
 ||sanscomplexe.be^
@@ -2319,6 +2346,7 @@
 ||skarlettblue.com^
 ||skims.com^
 ||skintwo.de^
+||skinworldwide.com^
 ||skiny.com^
 ||slateswim.com^
 ||sliponline.nl^
@@ -2447,6 +2475,7 @@
 ||syrupunderwear.com^
 ||ta3swim.com^
 ||taliacollins.co.uk^
+||tallulah-lingerie.co.uk^
 ||tallulahlove.com^
 ||tanyataylor.com^
 ||tasexy.com^
@@ -2455,11 +2484,13 @@
 ||taynie.at^
 ||tentree.com^
 ||tentree.us^
+||tetresponsiblewear.com^
 ||tezenis.com^
 ||the-bikini.com^
 ||thebeachcompany.in^
 ||thebikinishop.ie^
 ||thebikinishoppe.com^
+||thebragenie.com^
 ||thebrashop.com^
 ||thecoolhour.com^
 ||thecoolhour.jp^
@@ -2615,6 +2646,7 @@
 ||vickys-nylons.nl^
 ||vickysnylons.de^
 ||victoireboutique.com^
+||victoriaslittlebrashop.com^
 ||victoriassecret.co.uk^
 ||victoriassecret.com^
 ||victoriassecret.pl^
