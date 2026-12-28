@@ -112,6 +112,7 @@
 ||andieswim.com^
 ||andreaiyamah.com^
 ||andressalingerie.com.ar^
+||andressarda.com^
 ||anekdotboutique.com^
 ||angelafriedman.com^
 ||anielaparys.com^
@@ -669,6 +670,7 @@
 ||ciamaritima.com.br^
 ||cincin.com^
 ||circu.es^
+||citychic.co.nz^
 ||citychic.com.au^
 ||citychiconline.com^
 ||clarebare.com^
@@ -801,6 +803,7 @@
 ||diceunderwear.com^
 ||diceunderwear.nl^
 ||diciembre29.com^
+||dildoking.de^
 ||dilling.at^
 ||dilling.ch^
 ||dilling.com^
@@ -1323,6 +1326,7 @@
 ||intimorosa.com^
 ||intimorosa.it^
 ||invogue.shop^
+||ioannakourbela.com^
 ||iris-lingerie.be^
 ||iris-lingerie.com^
 ||isa-shop.com^
@@ -1437,6 +1441,7 @@
 ||klingel.de^
 ||klingel.eu^
 ||klingel.nl^
+||knickerbox.com^
 ||knickey.com^
 ||knix.ca^
 ||knix.com^
@@ -1586,6 +1591,7 @@
 ||liljathelabel.de^
 ||liljathelabel.eu^
 ||liljathelabel.fi^
+||lilleboutique.com^
 ||lilobeachwear.com.br^
 ||lilunderwear.ca^
 ||lilunderwear.com^
@@ -1774,6 +1780,7 @@
 ||margarethermione.com^
 ||marianaluchetti.com.ar^
 ||mariefrancelingerie.com^
+||mariejo.com^
 ||marife.ch^
 ||marikavera.com^
 ||marikavera.mx^
@@ -1781,6 +1788,7 @@
 ||marinepool.de^
 ||marinepool.fr^
 ||marksandspencer.com^
+||marksandspencer.sg^
 ||marlies-dekkers.com^
 ||marliesdekkers.com^
 ||marliesdekkers.nl^
@@ -2113,6 +2121,7 @@
 ||onlybrandsmalta.com^
 ||onlyhearts.com^
 ||onmyskin.de^
+||onne.com^
 ||oohcams.com^
 ||ookioh.com^
 ||ophelialingerie.be^
@@ -2625,7 +2634,15 @@
 ||sheertex.com^
 ||shefit.com^
 ||sheilathelabel.com^
+||shein.co.uk^
+||shein.com.co^
+||shein.com.hk^
+||shein.com.mx^
+||shein.com.vn^
 ||shein.com^
+||shein.in^
+||shein.se^
+||shein.tw^
 ||shescience.com.au^
 ||shesgotcurves.com^
 ||shhmilano.it^
@@ -2873,6 +2890,7 @@
 ||theonetwo.com^
 ||thepackunderwear.com^
 ||thereformation.com^
+||thereformation.fr^
 ||thesaltwatercollective.com^
 ||theseea.com^
 ||thesummerhouse.in^
@@ -3027,10 +3045,12 @@
 ||victoireboutique.com^
 ||victoriaslittlebrashop.com^
 ||victoriassecret.co.uk^
+||victoriassecret.com.sg^
 ||victoriassecret.com^
 ||victoriassecret.pl^
 ||viderislingerie.com^
 ||vilebrequin.com^
+||villafresca.com^
 ||vincija.com^
 ||vintage-style-bodensee.de^
 ||vipnudesexygirls.com^
