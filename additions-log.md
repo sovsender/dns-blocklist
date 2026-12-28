@@ -2893,3 +2893,52 @@
 | 2026-12-28 | bestusedpanties.com | 1 | domain name |
 | 2026-12-28 | bikiniandbikini.com | 1 | sitemap |
 | 2026-12-28 | maryyoung.ca | 1 | brand decision |
+| 2026-12-28 | 12thtribe.com | 1 | collections list, products list |
+| 2026-12-28 | 2plus1equals2.com | 1 | sitemap |
+| 2026-12-28 | abacaxi-nyc.com | 1 | sitemap |
+| 2026-12-28 | acaicomgranola.pt | 1 | home page |
+| 2026-12-28 | agossurf.com | 1 | home page |
+| 2026-12-28 | aguabendita.com.co | 1 | home page |
+| 2026-12-28 | allure-hawaii.com | 1 | home page |
+| 2026-12-28 | allure-swimwear-hawaii.com | 1 | home page |
+| 2026-12-28 | animliving.com | 1 | sitemap |
+| 2026-12-28 | ashantiswimwear.com | 1 | home page |
+| 2026-12-28 | augustineamsterdam.com | 1 | home page |
+| 2026-12-28 | aumarswimwear.com | 1 | home page |
+| 2026-12-28 | aureaswim.com | 1 | home page |
+| 2026-12-28 | ayalabel.com | 1 | home page |
+| 2026-12-28 | babipur.co.uk | 1 | products list |
+| 2026-12-28 | bahamamama.com.co | 1 | home page |
+| 2026-12-28 | bahiaboemia.com | 1 | home page |
+| 2026-12-28 | bahiamaria.com | 1 | home page |
+| 2026-12-28 | bahiamaria.com.co | 1 | home page |
+| 2026-12-28 | bambooclothing.co.uk | 1 | home page |
+| 2026-12-28 | baobabstore.com | 1 | home page |
+| 2026-12-28 | belamer.co | 1 | home page |
+| 2026-12-28 | beneathitallbras.com | 1 | home page |
+| 2026-12-28 | benoaswim.com | 1 | home page |
+| 2026-12-28 | bertilleisabeau.com | 1 | home page |
+| 2026-12-28 | blessedearth.com.au | 1 | sitemap |
+| 2026-12-28 | bo-star.com | 1 | home page |
+| 2026-12-28 | bohodot.es | 1 | home page |
+| 2026-12-28 | bondiactive.com | 1 | home page |
+| 2026-12-28 | boobdesign.com | 1 | home page |
+| 2026-12-28 | boodywear.com | 1 | home page |
+| 2026-12-28 | bott-lingerie.com | 1 | home page |
+| 2026-12-28 | bott-lingerie.fr | 1 | home page |
+| 2026-12-28 | bowandpearl.com | 1 | sitemap |
+| 2026-12-28 | bowswimwear.com | 1 | home page |
+| 2026-12-28 | bradelisny.com | 1 | home page |
+| 2026-12-28 | bravadodesigns.com | 1 | home page |
+| 2026-12-28 | breeth.co.za | 1 | category page |
+| 2026-12-28 | bungalowswim.com | 1 | home page |
+| 2026-12-28 | bynature.co.uk | 1 | home page |
+| 2026-12-28 | calamoon.es | 1 | home page |
+| 2026-12-28 | changewear.com | 1 | home page |
+| 2026-12-28 | christiebrownonline.com | 1 | home page |
+| 2026-12-28 | christopherjohnrogers.com | 1 | products list |
+| 2026-12-28 | circu.es | 1 | home page |
+| 2026-12-28 | cmbeachwear.com | 1 | home page |
+| 2026-12-28 | coastbycoast.com | 1 | home page |
+| 2026-12-28 | colorfulstandard.com | 1 | collections list |
+| 2026-12-28 | coshowroom.es | 1 | home page |
